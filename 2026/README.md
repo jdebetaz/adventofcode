@@ -9,9 +9,6 @@ Solutions for Advent of Code 2026 implemented in TypeScript.
 ├── day1/
 │   ├── input.txt
 │   └── main.ts
-├── day2/
-│   ├── input.txt
-│   └── main.ts
 └── ...
 ```
 
@@ -42,3 +39,5 @@ node main.ts --part [1|2]
 ## Notes
 
 - Input files are stored as `input.txt` in each day's directory
+- Solutions use TypeScript, formatted with oxfmt and linted with oxlint
+- Code prioritizes readability and idiomatic TypeScript patterns

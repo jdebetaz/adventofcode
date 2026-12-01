@@ -12,6 +12,9 @@ adventofcode/
 │   ├── day1/
 │   ├── day2/
 │   └── ...
+├── 2026/          # TypeScript
+│   ├── day1/
+│   └── ...
 └── README.md
 ```
 
@@ -20,6 +23,7 @@ adventofcode/
 | Year | Language | Status |
 |------|----------|--------|
 | 2025 | Rust     | Completed |
+| 2026 | TypeScript     | In progress |
 
 ## Running Solutions
 
@@ -31,7 +35,8 @@ Each year's folder contains specific instructions for running solutions in that 
 
 ## Progress
 
-- **2025**: Days completed: Check individual day folders
+- **2025**: Completed — see 2025/README.md
+- **2026**: In progress — see 2026/README.md
 
 ## Notes
 
