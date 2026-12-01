@@ -1,0 +1,44 @@
+# Advent of Code 2026 - TypeScript
+
+Solutions for Advent of Code 2026 implemented in TypeScript.
+
+## Structure
+
+```
+2026/
+├── day1/
+│   ├── input.txt
+│   └── main.ts
+├── day2/
+│   ├── input.txt
+│   └── main.ts
+└── ...
+```
+
+## Running Solutions
+
+To run a specific day's solution:
+
+```bash
+cd dayX
+node main.ts --part [1|2]
+```
+
+## Progress
+
+- [x] Day 1
+- [ ] Day 2
+- [ ] Day 3
+- [ ] Day 4
+- [ ] Day 5
+- [ ] Day 6
+- [ ] Day 7
+- [ ] Day 8
+- [ ] Day 9
+- [ ] Day 10
+- [ ] Day 11
+- [ ] Day 12
+
+## Notes
+
+- Input files are stored as `input.txt` in each day's directory
