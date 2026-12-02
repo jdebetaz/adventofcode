@@ -9,6 +9,9 @@ Solutions for Advent of Code 2026 implemented in TypeScript.
 ├── day1/
 │   ├── input.txt
 │   └── main.ts
+├── day2/
+│   ├── input.txt
+│   └── main.ts
 └── ...
 ```
 
@@ -24,7 +27,7 @@ node main.ts --part [1|2]
 ## Progress
 
 - [x] Day 1
-- [ ] Day 2
+- [x] Day 2
 - [ ] Day 3
 - [ ] Day 4
 - [ ] Day 5
