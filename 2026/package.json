@@ -12,6 +12,9 @@
 		"lint:fix": "oxlint --fix",
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
+	"dependencies": {
+		"commander": "^15.1.0"
+	},
 	"devDependencies": {
 		"@types/node": "^26.6.11",
 		"lint-staged": "^17.6.3",
@@ -22,8 +25,5 @@
 	"lint-staged": {
 		"*.{js,jsx,ts,tsx,mjs,cjs}": "npm run lint",
 		"*": "oxfmt --no-error-on-unmatched-pattern"
-	},
-	"dependencies": {
-		"commander": "^15.1.0"
 	}
 }
