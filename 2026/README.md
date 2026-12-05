@@ -12,15 +12,6 @@ Solutions for Advent of Code 2026 implemented in TypeScript.
 ├── day2/
 │   ├── input.txt
 │   └── main.ts
-├── day3/
-│   ├── input.txt
-│   └── main.ts
-├── day4/
-│   ├── input.txt
-│   └── main.ts
-├── day5/
-│   ├── input.txt
-│   └── main.ts
 └── ...
 ```
 
