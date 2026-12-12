@@ -37,7 +37,7 @@ node main.ts --part [1|2]
 - [x] Day 9
 - [x] Day 10
 - [x] Day 11
-- [ ] Day 12
+- [x] Day 12
 
 ## Notes
 
